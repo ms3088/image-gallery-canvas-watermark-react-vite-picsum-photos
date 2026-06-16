@@ -1,0 +1,1 @@
+export const images = Array.from({length:120},(_,i)=>({id:i,url:`https://picsum.photos/300/300?random=${i}`,}))
